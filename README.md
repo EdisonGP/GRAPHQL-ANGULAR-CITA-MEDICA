@@ -38,7 +38,7 @@ El código fuente se encuentra en la carpeta src/app y está organizado de la si
 1.  **Clonar el repositorio:**
 
     ```bash
-    git clone [https://github.com/EdisonGP/GRAPHQL-ANGULAR-CITA-MEDICA.git](https://github.com/EdisonGP/GRAPHQL-ANGULAR-CITA-MEDICA.git)
+    git clone https://github.com/EdisonGP/GRAPHQL-ANGULAR-CITA-MEDICA.git
     cd nombre-del-repo
     ```
 
