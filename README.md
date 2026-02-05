@@ -1,59 +1,80 @@
-# GraphqlFrontendCitaMedica
+# 🏥 CITA MEDICAS - Frontend (Angular 21)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.2.
+Este es el cliente web para la gestión de citas médicas, desarrollado con **Angular 21**. La aplicación consume una API GraphQL para administrar pacientes, médicos y sus agendas en tiempo real.
 
-## Development server
+## 🚀 Características Principales
 
-To start a local development server, run:
+- **Gestión de Estado con Signals:** Reactividad moderna y eficiente para el manejo de datos de pacientes y citas.
+- **Consultas GraphQL:** Integración con Apollo Client para obtener exactamente los datos necesarios, evitando el overfetching.
+- **Control Flow Nativo:** Implementación de la nueva sintaxis `@for`, `@if` y `@empty` para un renderizado óptimo.
+- **Formularios Reactivos:** Validaciones avanzadas para garantizar la integridad de la información médica.
+- **Componentes Standalone:** Arquitectura modular sin necesidad de archivos `AppModule` pesados.
 
-```bash
-ng serve
-```
+## 🛠️ Stack Tecnológico
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- **Framework:** Angular 21 (Signals & Standalone Components)
+- **API Client:** Apollo Client (GraphQL)
+- **Lenguaje:** TypeScript
+- **Estilos:** CSS3 con animaciones personalizadas (Slide-up effects)
 
-## Code scaffolding
+## 📁 Estructura del Proyecto
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+El código fuente se encuentra en la carpeta src/app y está organizado de la siguiente manera:
 
-```bash
-ng generate component component-name
-```
+- `core/`: Contiene la lógica central compartida.
+  services/: Servicio de GraphQL centralizado (graphql.service.ts) que maneja todas las peticiones a la API.
+  models/: Definiciones de interfaces y tipos de datos de TypeScript.
+- `features/`: Módulos de funcionalidades principales:
+  dashboard/: Panel principal con estadísticas y resumen.
+  patients/: Gestión de pacientes (Listado, Creación, Edición, Eliminación).
+  doctors/: Gestión de médicos y sus especialidades.
+  appointments/: Agendamiento y visualización de citas médicas.
+- `shared/`: Componentes y recursos reutilizables en toda la aplicación (ej. Sidebar, layout).
+- `app.routes.ts`: Definición de las rutas de navegación de la aplicación.
+- `graphql.provider.ts`: Configuración principal de Apollo Client para la conexión con el backend.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+El código fuente se encuentra en la carpeta src/app y está organizado de la siguiente manera:
 
-```bash
-ng generate --help
-```
+    core/: Contiene la lógica central compartida.
+        services/: Servicio de GraphQL centralizado (graphql.service.ts) que maneja todas las peticiones a la API.
+        models/: Definiciones de interfaces y tipos de datos de TypeScript.
+    features/: Módulos de funcionalidades principales:
+        dashboard/: Panel principal con estadísticas y resumen.
+        patients/: Gestión de pacientes (Listado, Creación, Edición, Eliminación).
+        doctors/: Gestión de médicos y sus especialidades.
+        appointments/: Agendamiento y visualización de citas médicas.
+    shared/: Componentes y recursos reutilizables en toda la aplicación (ej. Sidebar, layout).
+    app.routes.ts: Definición de las rutas de navegación de la aplicación.
+    graphql.provider.ts: Configuración principal de Apollo Client para la conexión con el backend.
 
-## Building
+## 📦 Instalación y Configuración
 
-To build the project run:
+1.  **Clonar el repositorio:**
 
-```bash
-ng build
-```
+    ```bash
+    git clone [https://github.com/EdisonGP/GRAPHQL-ANGULAR-CITA-MEDICA.git](https://github.com/EdisonGP/GRAPHQL-ANGULAR-CITA-MEDICA.git)
+    cd nombre-del-repo
+    ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+2.  **Instalar dependencias:**
 
-## Running unit tests
+    ```bash
+    npm install
+    ```
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+3.  **Configurar el endpoint:**
+    Asegúrate de que la URL de tu backend de Apollo esté correctamente configurada en los archivos de `environments` o en tu `graphql.provider.ts`.
 
-```bash
-ng test
-```
+4.  **Ejecutar en desarrollo:**
+    ```bash
+    npm start
+    ```
+    Accede a `http://localhost:4200` en tu navegador.
 
-## Running end-to-end tests
+## Licencia
 
-For end-to-end (e2e) testing, run:
+Este proyecto está licenciado bajo la **MIT License** - consulta el archivo [LICENSE](LICENSE) para más detalles.
 
-```bash
-ng e2e
-```
+---
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+**Desarrollado por Edison Guaichico** - [Perfil de GitHub](https://github.com/EdisonGP)
