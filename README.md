@@ -1,4 +1,4 @@
-# 🏥 CITA MEDICAS - Frontend (Angular 21)
+# 🏥 CITA MEDICA - Frontend (Angular 21)
 
 Este es el cliente web para la gestión de citas médicas, desarrollado con **Angular 21**. La aplicación consume una API GraphQL para administrar pacientes, médicos y sus agendas en tiempo real.
 
@@ -32,20 +32,6 @@ El código fuente se encuentra en la carpeta src/app y está organizado de la si
 - `shared/`: Componentes y recursos reutilizables en toda la aplicación (ej. Sidebar, layout).
 - `app.routes.ts`: Definición de las rutas de navegación de la aplicación.
 - `graphql.provider.ts`: Configuración principal de Apollo Client para la conexión con el backend.
-
-El código fuente se encuentra en la carpeta src/app y está organizado de la siguiente manera:
-
-    core/: Contiene la lógica central compartida.
-        services/: Servicio de GraphQL centralizado (graphql.service.ts) que maneja todas las peticiones a la API.
-        models/: Definiciones de interfaces y tipos de datos de TypeScript.
-    features/: Módulos de funcionalidades principales:
-        dashboard/: Panel principal con estadísticas y resumen.
-        patients/: Gestión de pacientes (Listado, Creación, Edición, Eliminación).
-        doctors/: Gestión de médicos y sus especialidades.
-        appointments/: Agendamiento y visualización de citas médicas.
-    shared/: Componentes y recursos reutilizables en toda la aplicación (ej. Sidebar, layout).
-    app.routes.ts: Definición de las rutas de navegación de la aplicación.
-    graphql.provider.ts: Configuración principal de Apollo Client para la conexión con el backend.
 
 ## 📦 Instalación y Configuración
 
