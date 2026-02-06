@@ -1,5 +1,7 @@
 # 🏥 CITA MEDICA - Frontend (Angular 21)
 
+![Cita-Medica-Angular](public/cita-medica.png)
+
 Este es el cliente web para la gestión de citas médicas, desarrollado con **Angular 21**. La aplicación consume una API GraphQL para administrar pacientes, médicos y sus agendas en tiempo real.
 
 ## 🚀 Características Principales
